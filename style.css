@@ -1,0 +1,611 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial,Helvetica,sans-serif;
+    color: #13233c;
+    background: #f5f6f8;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #0a1932;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 6%;
+    gap: 20px;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.logo {
+    width: 205px;
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    font-size: 13px;
+}
+
+nav a:hover,.textlink:hover {
+    color: #e63348;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #d9273d;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    padding: 15px 24px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: #b7192e;
+    transform: translateY(-2px);
+}
+
+#menu {
+    display: none;
+}
+
+.hero {
+    min-height: 660px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg,#08172ff5 0%,#08172fc9 36%,#08172f25 100%),url('assets/carreta.png') center/cover;
+    color: white;
+    padding: 70px 8% 100px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.8px;
+    color: #e63348;
+}
+
+.hero .eyebrow,.coverage .eyebrow,.quote .eyebrow {
+    color: #ff6778;
+}
+
+h1,h2,h3,p {
+    margin: 0 0 20px;
+}
+
+h1 {
+    font-size: clamp(44px,6vw,86px);
+    line-height: 1.03;
+    letter-spacing: -3px;
+    margin-top: 22px;
+}
+
+h1 em {
+    font-style: normal;
+    color: #fff;
+}
+
+h2 {
+    font-size: clamp(30px,4vw,52px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+    margin-top: 12px;
+}
+
+h3 {
+    font-size: 26px;
+    line-height: 1.2;
+}
+
+p {
+    color: #56657a;
+}
+
+.hero p,.coverage p,.quote p {
+    color: #c7d3e3;
+    max-width: 510px;
+    font-size: 18px;
+}
+
+.secondary {
+    display: inline-block;
+    margin: 18px;
+    color: white;
+    font-size: 14px;
+}
+
+.hero-foot {
+    position: absolute;
+    bottom: 24px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-top: 1px solid #ffffff50;
+    padding-top: 16px;
+}
+
+.strip {
+    display: flex;
+    justify-content: space-around;
+    background: #fff;
+    padding: 28px 6%;
+    gap: 15px;
+    border-bottom: 1px solid #dce1e8;
+}
+
+.strip div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.strip b {
+    font-size: 36px;
+    color: #0d2c57;
+}
+
+.section {
+    padding: 90px 8%;
+}
+
+.about,.coverage,.quote,.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.photo {
+    position: relative;
+    padding: 0 15px 15px 0;
+}
+
+.photo:before {
+    content: '';
+    position: absolute;
+    inset: 25px 0 0 25px;
+    background: #d9273d;
+}
+
+.photo img {
+    position: relative;
+    width: 100%;
+    display: block;
+}
+
+.photo span {
+    position: absolute;
+    bottom: 26px;
+    left: 12px;
+    background: #0a1932;
+    color: white;
+    padding: 9px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.textlink {
+    font-weight: 700;
+    color: #173d70;
+}
+
+.services {
+    background: #e9edf3;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    margin-top: 32px;
+}
+
+.cards article {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #14233d0b;
+}
+
+.service-art {
+    height: 210px;
+    background: linear-gradient(135deg,#13284b,#345e90);
+    display: grid;
+    place-items: center;
+}
+
+.service-art svg {
+    width: 80%;
+    max-width: 350px;
+}
+
+.pallets {
+    background: linear-gradient(135deg,#1b2b42,#60718a);
+}
+
+.cardbody {
+    padding: 28px;
+}
+
+.cardbody small {
+    color: #d9273d;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.cardbody h3 {
+    margin-top: 10px;
+}
+
+.coverage,.quote {
+    background: #0a1932;
+    color: white;
+}
+
+.regions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.regions span {
+    border: 1px solid #476185;
+    padding: 8px 13px;
+    border-radius: 4px;
+}
+
+.mapgraphic {
+    text-align: center;
+    color: #aabbd2;
+}
+
+.mapgraphic svg {
+    width: 100%;
+    max-height: 370px;
+}
+
+.mapgraphic small {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.gallerygrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+}
+
+.gallerygrid div {
+    min-height: 320px;
+    position: relative;
+    background-image: linear-gradient(0deg,#07162cbb,transparent 60%),url('assets/carreta.png');
+    background-size: cover;
+}
+
+.g1 {
+    background-position: center;
+}
+
+.g2 {
+    background-position: right;
+    background-size: auto 135%!important;
+}
+
+.gallerygrid span {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.quote form {
+    display: grid;
+    gap: 14px;
+    background: #142b4c;
+    padding: 28px;
+    border-radius: 8px;
+}
+
+.quote label {
+    display: grid;
+    gap: 5px;
+    font-size: 13px;
+}
+
+.quote input,.quote select,.quote textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #526580;
+    border-radius: 4px;
+    background: #fff;
+    color: #13233c;
+    font: inherit;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.contact iframe {
+    width: 100%;
+    height: 340px;
+    border: 0;
+    border-radius: 8px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #071327;
+    color: #bdc9d9;
+    padding: 28px 8%;
+    font-size: 12px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #168b49;
+    color: white;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 4px 20px #0004;
+    z-index: 20;
+}
+
+:focus-visible {
+    outline: 3px solid #f7a63b;
+    outline-offset: 4px;
+}
+
+@media(max-width:850px) {
+    header {
+        padding: 10px 5%;
+    }
+
+    .logo {
+        width: 165px;
+    }
+
+    #menu {
+        display: block;
+        background: transparent;
+        color: white;
+        border: 0;
+        font-size: 27px;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #0a1932;
+        padding: 22px;
+        flex-direction: column;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .top {
+        display: none;
+    }
+
+    .hero {
+        min-height: 590px;
+        background-position: 42% center;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .about,.coverage,.quote,.contact {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .cards,.gallerygrid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip {
+        flex-wrap: wrap;
+    }
+
+    .strip b {
+        font-size: 26px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .gallerygrid div {
+        min-height: 240px;
+    }
+
+}
+
+@media(max-width:400px) {
+    .fields {
+        grid-template-columns: 1fr;
+    }
+
+    .quote form {
+        padding: 16px;
+    }
+
+    .secondary {
+        margin-left: 0;
+    }
+
+}
+
+/* Fotos promocionais e interações */
+.hero {
+    background-image: linear-gradient(90deg, #08172fc9 0%, #08172f75 38%, #08172f18 100%), url('assets/banner-rodovia.webp');
+}
+.gallerygrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.gallerygrid div {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    background: #08172f;
+    overflow: hidden;
+    border-radius: 12px;
+    isolation: isolate;
+}
+.gallerygrid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.gallerygrid div::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 65%, #08172fbb);
+    pointer-events: none;
+}
+.gallerygrid span { z-index: 1; }
+.gallery-note { font-size: 12px; opacity: .75; }
+.photo { overflow: hidden; }
+.photo img, .gallerygrid img, .service-art svg {
+    transition: transform .45s ease, filter .45s ease;
+}
+.cards article, .gallerygrid div, .strip > div, .mapgraphic {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+@media (hover: hover) {
+    .photo:hover img, .gallerygrid div:hover img {
+        transform: scale(1.06);
+        filter: brightness(1.08);
+    }
+    .cards article:hover, .gallerygrid div:hover, .strip > div:hover, .mapgraphic:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 32px #10264a30;
+    }
+    .cards article:hover .service-art svg { transform: scale(1.07); }
+}
+@media (max-width: 760px) {
+    .gallerygrid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .photo img, .gallerygrid img, .service-art svg, .cards article,
+    .gallerygrid div, .strip > div, .mapgraphic { transition: none; }
+    .photo:hover img, .gallerygrid div:hover img, .cards article:hover,
+    .gallerygrid div:hover, .strip > div:hover, .mapgraphic:hover,
+    .cards article:hover .service-art svg { transform: none; }
+}
+
+/* Fotografias dos serviços de transporte */
+.service-art.bulk,
+.service-art.pallets {
+    overflow: hidden;
+    display: block;
+}
+
+.service-art.bulk img,
+.service-art.pallets img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+    transition: transform .45s ease, filter .45s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .cards article:hover .service-art.bulk img,
+    .cards article:hover .service-art.pallets img {
+        transform: scale(1.06);
+        filter: brightness(1.08);
+    }
+}
+/* Ajuste da imagem de carga a granel */
+.service-art.bulk img {
+    object-fit: cover ;
+    object-position: center;
+    transform: scale(1);
+}
+
+/* Fundo da caixa da imagem */
+.service-art.bulk {
+    background-color: #08172f;
+}
+
+/* Animação suave ao passar o mouse */
+.cards article:hover .service-art.bulk img {
+    transform: scale(1.03);
+}
+/* Vídeo da frota na galeria */
+.gallerygrid .g1 video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform .45s ease, filter .45s ease;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .gallerygrid .g1:hover video {
+        transform: scale(1.06);
+        filter: brightness(1.08);
+    }
+}
